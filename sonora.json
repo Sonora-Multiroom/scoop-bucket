@@ -1,22 +1,30 @@
 {
-    "version": "0.4.3",
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/Sonora-Multiroom/sonora-cli/releases/download/v0.4.3/sonora-cli_0.4.3_windows_amd64.zip",
-            "bin": [
-                "sonora.exe"
-            ],
-            "hash": "09800a7672df8ff2cc00632a8e89e2a75e96a2dfa2be2a011fbf1d7ba53d3f2e"
-        },
-        "arm64": {
-            "url": "https://github.com/Sonora-Multiroom/sonora-cli/releases/download/v0.4.3/sonora-cli_0.4.3_windows_arm64.zip",
-            "bin": [
-                "sonora.exe"
-            ],
-            "hash": "57536a25ba45e72d1e6dea31e9fd6702af9562ecc9ce812d363810e6d3020698"
-        }
+  "version": "0.4.3",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Sonora-Multiroom/sonora-cli/releases/download/v0.4.3/sonora-cli_0.4.3_windows_amd64.zip",
+      "bin": [
+        "sonora.exe",
+        [
+          "sonora.exe",
+          "multiroom"
+        ]
+      ],
+      "hash": "09800a7672df8ff2cc00632a8e89e2a75e96a2dfa2be2a011fbf1d7ba53d3f2e"
     },
-    "homepage": "https://github.com/Sonora-Multiroom/sonora-cli",
-    "license": "AGPL-3.0",
-    "description": "Sonora CLI"
+    "arm64": {
+      "url": "https://github.com/Sonora-Multiroom/sonora-cli/releases/download/v0.4.3/sonora-cli_0.4.3_windows_arm64.zip",
+      "bin": [
+        "sonora.exe",
+        [
+          "sonora.exe",
+          "multiroom"
+        ]
+      ],
+      "hash": "57536a25ba45e72d1e6dea31e9fd6702af9562ecc9ce812d363810e6d3020698"
+    }
+  },
+  "homepage": "https://github.com/Sonora-Multiroom/sonora-cli",
+  "license": "AGPL-3.0",
+  "description": "Sonora CLI"
 }
